@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный бюджет — Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <span class="header__logo">БюджетТрек</span>
+            <button class="header__burger" id="burgerBtn">&#9776;</button>
+            <nav class="header__nav" id="mainNav">
+                <a href="index.html" class="header__link">Главная</a>
+                <a href="registration.html" class="header__link header__link_active">Регистрация</a>
+                <a href="account.html" class="header__link">Кабинет</a>
+                <a href="services.html" class="header__link">Инструменты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="auth-section">
+            <form class="auth-form" id="regForm">
+                <h2 class="auth-form__title">Регистрация</h2>
+                
+                <div class="auth-form__field">
+                    <label class="auth-form__label" for="username">Имя пользователя</label>
+                    <input class="auth-form__input" type="text" id="username" required>
+                </div>
+
+                <div class="auth-form__field">
+                    <label class="auth-form__label" for="email">Электронная почта (Email)</label>
+                    <input class="auth-form__input" type="email" id="email" required>
+                </div>
+
+                <div class="auth-form__field">
+                    <label class="auth-form__label" for="password">Пароль</label>
+                    <input class="auth-form__input" type="password" id="password" required>
+                </div>
+
+                <div class="auth-form__field">
+                    <label class="auth-form__label" for="confirmPassword">Подтверждение пароля</label>
+                    <input class="auth-form__input" type="password" id="confirmPassword" required>
+                </div>
+
+                <div class="auth-form__checkbox-group">
+                    <input class="auth-form__checkbox" type="checkbox" id="agree" required>
+                    <label class="auth-form__checkbox-label" for="agree">Согласен с правилами сервиса</label>
+                </div>
+
+                <button class="auth-form__button" type="submit">Зарегистрироваться</button>
+                <p class="auth-form__text">Уже есть аккаунт? <a href="account.html" class="auth-form__link">Войти</a></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 БюджетТрек. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный бюджет — Личный кабинет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <span class="header__logo">БюджетТрек</span>
+            <button class="header__burger" id="burgerBtn">&#9776;</button>
+            <nav class="header__nav" id="mainNav">
+                <a href="index.html" class="header__link">Главная</a>
+                <a href="registration.html" class="header__link">Регистрация</a>
+                <a href="account.html" class="header__link header__link_active">Кабинет</a>
+                <a href="services.html" class="header__link">Инструменты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="profile-section">
+            <section class="profile">
+                <div class="profile__info">
+                    <!-- Заглушка дефолтного аватара в виде SVG-карты данных, чтобы не использовать сторонние картинки -->
+                    <svg class="profile__avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" fill="#dee2e6"/>
+                        <circle cx="16" cy="12" r="6" fill="#6c757d"/>
+                        <path d="M4 28 C4 20, 28 20, 28 28" fill="#6c757d"/>
+                    </svg>
+                    <div class="profile__meta">
+                        <h2 class="profile__name">Иван Иванов</h2>
+                        <p class="profile__email">ivan@example.com</p>
+                    </div>
+                </div>
+                <button class="profile__logout-btn" onclick="location.href='index.html'">Выйти из аккаунта</button>
+            </section>
+
+            <section class="history">
+                <h3 class="history__title">Последние действия</h3>
+                <div class="history__table-wrapper">
+                    <table class="history__table">
+                        <thead>
+                            <tr>
+                                <th>Дата</th>
+                                <th>Действие</th>
+                                <th>Статус</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>18.05.2026</td>
+                                <td>Вход в личный кабинет</td>
+                                <td>Успешно</td>
+                            </tr>
+                            <tr>
+                                <td>17.05.2026</td>
+                                <td>Добавление операции «Продукты»</td>
+                                <td>Сохранено</td>
+                            </tr>
+                            <tr>
+                                <td>15.05.2026</td>
+                                <td>Регистрация в системе</td>
+                                <td>Успешно</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 БюджетТрек. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,581 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    color: #2b9348;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button, input, select {
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dee2e6;
+    position: relative;
+    z-index: 10;
+}
+
+.header__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2b9348;
+}
+
+.header__burger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #212529;
+}
+
+.header__nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.header__link {
+    color: #212529;
+    font-weight: 500;
+}
+
+.header__link:hover {
+    color: #2b9348;
+    text-decoration: none;
+}
+
+.header__link_active {
+    color: #2b9348;
+    border-bottom: 2px solid #2b9348;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background-color: #ffffff;
+    border-top: 1px solid #dee2e6;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.footer__links {
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+
+.promo-block {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+    position: relative;
+    width: 100%;
+}
+
+.promo-block__title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.promo-block__description {
+    font-size: 1.2rem;
+    color: #495057;
+    margin-bottom: 2rem;
+}
+
+.promo-block__button {
+    display: inline-block;
+    background-color: #2b9348;
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.promo-block__button:hover {
+    background-color: #247a3c;
+    text-decoration: none;
+}
+
+.promo-block__svg {
+    position: absolute;
+    top: 10%;
+    right: 5%;
+    width: 100px;
+    height: 100px;
+    fill: #dee2e6;
+    z-index: -1;
+}
+
+.advantages {
+    background-color: #ffffff;
+    border-top: 1px solid #dee2e6;
+    border-bottom: 1px solid #dee2e6;
+    padding: 4rem 2rem;
+}
+
+.advantages__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 2rem;
+}
+
+.advantages__item {
+    flex: 1;
+    padding: 1.5rem;
+    border: 1px solid #dee2e6;
+    text-align: center;
+}
+
+.advantages__title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: #212529;
+}
+
+.advantages__text {
+    font-size: 0.95rem;
+    color: #495057;
+}
+
+
+.auth-section {
+    max-width: 450px;
+    width: 100%;
+    margin: auto;
+    padding: 2rem;
+}
+
+.auth-form {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    padding: 2rem;
+}
+
+.auth-form__title {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.auth-form__field {
+    margin-bottom: 1.25rem;
+}
+
+.auth-form__label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.auth-form__input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #dee2e6;
+    outline: none;
+}
+
+.auth-form__input:focus {
+    border-color: #2b9348;
+}
+
+.auth-form__checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.auth-form__checkbox {
+    margin-top: 0.25rem;
+}
+
+.auth-form__checkbox-label {
+    font-size: 0.9rem;
+}
+
+.auth-form__button {
+    width: 100%;
+    background-color: #2b9348;
+    color: #ffffff;
+    padding: 0.75rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.auth-form__button:hover {
+    background-color: #247a3c;
+}
+
+.auth-form__text {
+    font-size: 0.9rem;
+    text-align: center;
+    color: #495057;
+}
+
+.auth-form__error {
+    color: #d90429;
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+
+.profile-section {
+    max-width: 800px;
+    width: 100%;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.profile {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.profile__info {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.profile__avatar {
+    width: 80px;
+    height: 80px;
+    background-color: #dee2e6;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile__name {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.profile__email {
+    color: #6c757d;
+}
+
+.profile__logout-btn {
+    background-color: transparent;
+    color: #d90429;
+    border: 1px solid #d90429;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.profile__logout-btn:hover {
+    background-color: #d90429;
+    color: #ffffff;
+}
+
+.history {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    padding: 2rem;
+}
+
+.history__title {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.history__table-wrapper {
+    overflow-x: auto;
+}
+
+.history__table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.history__table th, .history__table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.history__table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+
+.tracker-section {
+    max-width: 1000px;
+    width: 100%;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.tracker__summary {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.tracker__card {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.tracker__card span {
+    font-weight: bold;
+}
+
+#totalBalance { color: #212529; }
+#totalIncome { color: #2b9348; }
+#totalExpense { color: #d90429; }
+
+
+.tracker__progress-container {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+.tracker__progress-label {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    display: block;
+    font-weight: 500;
+}
+
+.tracker__progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #dee2e6;
+    position: relative;
+    overflow: hidden;
+}
+
+.tracker__progress-fill {
+    height: 100%;
+    width: 0%; 
+    background-color: #2b9348;
+    transition: width 0.3s ease;
+}
+
+.tracker-form {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    padding: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.tracker-form__input, .tracker-form__select {
+    flex: 1;
+    min-width: 150px;
+    padding: 0.5rem;
+    border: 1px solid #dee2e6;
+}
+
+.tracker-form__button {
+    background-color: #2b9348;
+    color: #ffffff;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tracker-form__button:hover {
+    background-color: #247a3c;
+}
+
+.operations-list {
+    list-style: none;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    margin-bottom: 1.5rem;
+}
+
+.operations-list__item {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #dee2e6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.operations-list__item:last-child {
+    border-bottom: none;
+}
+
+/* Скрытие строк для пагинации */
+.operations-list__item_hidden {
+    display: none !important;
+}
+
+.operations-list__name {
+    font-weight: 500;
+}
+
+.operations-list__amount_income {
+    color: #2b9348;
+    font-weight: bold;
+}
+
+.operations-list__amount_expense {
+    color: #d90429;
+    font-weight: bold;
+}
+
+.tracker__more-btn {
+    display: block;
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    padding: 0.75rem;
+    cursor: pointer;
+    font-weight: 500;
+    text-align: center;
+}
+
+.tracker__more-btn:hover {
+    background-color: #f8f9fa;
+}
+
+/* --- СТРАНИЦА: 404.html (СТРАНИЦА ОШИБКИ) --- */
+.error-block {
+    text-align: center;
+    margin: auto;
+    padding: 2rem;
+}
+
+.error-block__code {
+    font-size: 6rem;
+    font-weight: 900;
+    color: #dee2e6;
+    line-height: 1;
+}
+
+.error-block__message {
+    font-size: 1.5rem;
+    margin: 1rem 0 2rem 0;
+    color: #495057;
+}
+
+/* --- ТРЕБОВАНИЯ К АДАПТИВНОСТИ (МЕДИА-ЗАПРОСЫ) --- */
+@media (max-width: 796px) {
+    /* 1. Адаптивное бургер-меню */
+    .header__burger {
+        display: block;
+    }
+    
+    .header__nav {
+        display: none; /* Скрыто по дефолту на мобильных */
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        border-bottom: 1px solid #dee2e6;
+        padding: 1rem 2rem;
+        gap: 1rem;
+    }
+    
+    .header__nav_open {
+        display: flex; /* Открывается по классу через JS */
+    }
+
+    /* 2. Перестройка сетки преимуществ в вертикальный стек */
+    .advantages__container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    /* 3. Оптимизация размеров шрифтов и отступов */
+    .promo-block {
+        padding: 2.5rem 1rem;
+    }
+    
+    .promo-block__title {
+        font-size: 1.5rem;
+    }
+    
+    .advantages {
+        padding: 2.5rem 1rem;
+    }
+
+    /* 4. Скрытие декоративных SVG-элементов */
+    .promo-block__svg {
+        display: none;
+    }
+
+    /* Дополнительная мобильная адаптивность для форм и карточек */
+    .tracker-form {
+        flex-direction: column;
+    }
+    .tracker__summary {
+        flex-direction: column;
+    }
+    .profile {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
